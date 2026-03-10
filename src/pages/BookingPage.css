@@ -1,0 +1,184 @@
+.booking-page {
+  animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.booking-page h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #333;
+  font-size: 2.5rem;
+}
+
+.room-selection h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #666;
+}
+
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.booking-flow {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.selected-room-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.selected-room-info h2 {
+  color: #333;
+  margin: 0;
+}
+
+.change-room-btn {
+  background-color: #667eea;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.change-room-btn:hover {
+  background-color: #764ba2;
+}
+
+.confirmation-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 3rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  animation: popIn 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  background: #4CAF50;
+  color: white;
+  font-size: 3rem;
+  line-height: 80px;
+  border-radius: 50%;
+  margin: 0 auto 1.5rem;
+}
+
+.confirmation-container h2 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.booking-details {
+  text-align: left;
+  background: #f5f5f5;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin: 2rem 0;
+}
+
+.booking-details h3 {
+  color: #667eea;
+  margin-bottom: 1rem;
+}
+
+.booking-details p {
+  margin: 0.5rem 0;
+  color: #555;
+}
+
+.new-booking-btn, .home-btn {
+  background-color: #667eea;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 0.5rem;
+  transition: background-color 0.3s;
+}
+
+.new-booking-btn:hover, .home-btn:hover {
+  background-color: #764ba2;
+}
+
+/* Responsiv design */
+@media (max-width: 768px) {
+  .booking-page h1 {
+    font-size: 2rem;
+  }
+
+  .rooms-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .selected-room-info {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .confirmation-container {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+
+  .success-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 2rem;
+    line-height: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .booking-page h1 {
+    font-size: 1.5rem;
+  }
+
+  .booking-details {
+    padding: 1rem;
+  }
+
+  .new-booking-btn, .home-btn {
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+}

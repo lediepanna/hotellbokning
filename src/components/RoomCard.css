@@ -1,0 +1,101 @@
+.room-card {
+  background: white;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.room-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.room-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  transform: scaleX(0);
+  transition: transform 0.3s;
+}
+
+.room-card:hover::before {
+  transform: scaleX(1);
+}
+
+.room-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.room-card h3 {
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.room-description {
+  color: #666;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.room-price {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #667eea;
+  margin-bottom: 1.5rem;
+}
+
+.select-room-btn {
+  background-color: #667eea;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  width: 100%;
+}
+
+.select-room-btn:hover {
+  background-color: #764ba2;
+}
+
+/* Responsiv design */
+@media (max-width: 768px) {
+  .room-card {
+    padding: 1.5rem;
+  }
+
+  .room-icon {
+    font-size: 2.5rem;
+  }
+
+  .room-card h3 {
+    font-size: 1.25rem;
+  }
+
+  .room-price {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .room-card {
+    padding: 1rem;
+  }
+
+  .room-icon {
+    font-size: 2rem;
+  }
+}
